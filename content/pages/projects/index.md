@@ -1,10 +1,10 @@
 ---
 type: ProjectFeedLayout
 title: Projects
-colors: colors-a
+colors: colors-b
 projectFeed:
   type: ProjectFeedSection
-  colors: colors-f
+  colors: colors-b
   showDate: false
   showDescription: true
   showReadMoreLink: true
@@ -24,7 +24,7 @@ topSections:
     title: Projects
     subtitle: ''
     actions: []
-    colors: colors-f
+    colors: colors-b
     backgroundSize: full
     elementId: ''
     styles:
@@ -38,52 +38,5 @@ topSections:
           - pr-4
         flexDirection: row
         textAlign: left
-bottomSections:
-  - type: ContactSection
-    title: Contact Me
-    text: ''
-    form:
-      type: FormBlock
-      title: Title of the form
-      fields:
-        - type: TextFormControl
-          name: name
-          label: Name
-          hideLabel: true
-          placeholder: Your name
-          width: 1/2
-          isRequired: 'true'
-        - type: EmailFormControl
-          name: email
-          label: Name
-          hideLabel: true
-          placeholder: Your email
-          width: 1/2
-          isRequired: 'true'
-        - type: TextareaFormControl
-          name: message
-          label: Type your message here...
-          hideLabel: true
-          placeholder: Type your message here...
-          width: full
-          isRequired: true
-      submitLabel: Send Message
-      elementId: contact-form
-      styles:
-        self:
-          textAlign: center
-    colors: colors-f
-    backgroundSize: full
-    elementId: contact
-    styles:
-      self:
-        height: auto
-        width: narrow
-        padding:
-          - pt-28
-          - pb-36
-          - pl-4
-          - pr-4
-        flexDirection: row
-        textAlign: center
+bottomSections: []
 ---

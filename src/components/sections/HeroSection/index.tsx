@@ -23,7 +23,7 @@ export default function Component(props: HeroSection) {
                 <div className={classNames('flex-1 w-full', mapStyles({ textAlign: sectionAlign }))}>
                     {title && (
                         <AnnotatedField path=".title">
-                            <h1 className="text-5xl sm:text-6xl">{title}</h1>
+                            <h1 className="text-4xl sm:text-5xl lg:text-6xl">{title}</h1>
                         </AnnotatedField>
                     )}
                     {subtitle && (

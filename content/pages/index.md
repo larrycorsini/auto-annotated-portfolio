@@ -13,15 +13,11 @@ sections:
   - elementId: ''
     colors: colors-b
     backgroundSize: full
-    title: Network Administrator - aspiring cybersecurity expert & tech enthusiast
+    title: Network Operations & Data Center Infrastructure
     subtitle: >-
-      – with a B.Sc. in IT (Network Administration & Security) and hands-on
-      experience in enterprise cloud infrastructure, virtualization, and
-      security, I thrive on solving complex problems and building reliable,
-      scalable systems. From data center operations to homelab experiments with
-      OPNsense and Proxmox VE, I'm constantly sharpening my skills in network
-      infrastructure, cybersecurity, and cloud technologies. Let's connect and
-      explore opportunities to collaborate!
+      Data Center Support Services Technician at Oracle (OCI). Hyperscale
+      structured cabling, fiber connectivity, and IP networking — field
+      repair, incident troubleshooting, and root-cause work.
     styles:
       self:
         height: auto
@@ -32,8 +28,8 @@ sections:
           - ml-0
           - mr-0
         padding:
-          - pt-36
-          - pb-48
+          - pt-24
+          - pb-32
           - pl-4
           - pr-4
         flexDirection: row-reverse
@@ -44,11 +40,11 @@ sections:
 
 
   - type: CtaSection
-    title: Explore My Expertise in Network Administration
+    title: Open to Network Operations Roles
     text: >+
-      With hands-on experience in network design, security, and optimization,
-      I'm ready to help businesses build and maintain reliable network
-      infrastructures.
+      I'm looking for a GNOC or network engineer role around Salt Lake City —
+      or remote. If your team needs someone who traces fiber, triages
+      hardware, and documents the fix, let's talk.
 
     actions:
       - type: Button
@@ -96,8 +92,8 @@ sections:
     showReadMoreLink: true
     variant: variant-b
     projects:
+      - content/pages/projects/project-four.md
       - content/pages/projects/project-two.md
-      - content/pages/projects/project-three.md
       - content/pages/projects/project-one.md
     styles:
       self:
@@ -110,6 +106,53 @@ sections:
           - pr-4
         textAlign: left
     subtitle: Projects
+  - type: CtaSection
+    title: Go Deeper
+    text: >+
+      Tour the home lab topology, read four troubleshooting write-ups from
+      real incidents, and see where the CCNA stands.
+    actions:
+      - type: Button
+        label: Home Lab
+        altText: Home Lab
+        url: /homelab
+        showIcon: true
+        icon: arrowRight
+        iconPosition: right
+        style: primary
+        elementId: ''
+      - type: Button
+        label: Case Studies
+        altText: Case Studies
+        url: /case-studies
+        showIcon: true
+        icon: arrowRight
+        iconPosition: right
+        style: primary
+        elementId: ''
+      - type: Button
+        label: CCNA Progress
+        altText: CCNA Progress
+        url: /ccna
+        showIcon: true
+        icon: arrowRight
+        iconPosition: right
+        style: primary
+        elementId: ''
+    colors: colors-d
+    backgroundSize: full
+    elementId: ''
+    styles:
+      self:
+        height: auto
+        width: narrow
+        padding:
+          - pt-28
+          - pb-28
+          - pl-4
+          - pr-4
+        flexDirection: col
+        textAlign: center
   - type: ContactSection
     title: Contact Me
     text: ''
@@ -126,7 +169,7 @@ sections:
           isRequired: 'true'
         - type: EmailFormControl
           name: email
-          label: Name
+          label: Email
           hideLabel: true
           placeholder: Your email
           width: 1/2

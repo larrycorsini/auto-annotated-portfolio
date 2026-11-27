@@ -1,7 +1,7 @@
 ---
 type: ProjectLayout
 title: OPNsense Tunnel Setup
-colors: colors-a
+colors: colors-b
 date: '2025-02-15'
 client: Secure Remote Network Access
 description: >-

@@ -1,7 +1,7 @@
 ---
 type: ProjectLayout
 title: Jellyfin Media Server in Proxmox
-colors: colors-a
+colors: colors-b
 date: '2025-02-01'
 client: Self-Hosted Media Server Deployment
 description: >-

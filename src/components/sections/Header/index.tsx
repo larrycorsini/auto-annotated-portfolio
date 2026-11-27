@@ -73,7 +73,7 @@ function HeaderVariantB(props) {
             )}
             {socialLinks.length > 0 && (
                 <ul
-                    className={classNames('hidden border-l border-current lg:flex', {
+                    className={classNames('hidden border-l border-current pr-4 lg:flex', {
                         'ml-auto': primaryLinks.length === 0
                     })}
                 >

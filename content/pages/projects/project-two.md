@@ -1,7 +1,7 @@
 ---
 type: ProjectLayout
 title: Proxmox VE-Based Home Lab
-colors: colors-a
+colors: colors-b
 date: '2025-02-01'
 client: Virtualized Networking and Security Lab
 description: >-
@@ -52,3 +52,5 @@ The lab was designed to simulate a secure and optimized network environment, wit
 *   Created a lab that could evolve to support more complex configurations in the future
 
 This project was an important step in refining my skills in network management, security, and monitoring, helping me create a robust, isolated virtualized lab to test various configurations and network setups.
+
+See the full setup on the [Home Lab page](/homelab).

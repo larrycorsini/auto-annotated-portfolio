@@ -20,9 +20,16 @@ layer(base);
     }
     body {
         @apply flex flex-col min-h-screen;
+        overflow-x: clip;
     }
     body > div {
         @apply flex flex-col grow;
+    }
+
+    img,
+    video {
+        max-width: 100%;
+        height: auto;
     }
 
     h1,

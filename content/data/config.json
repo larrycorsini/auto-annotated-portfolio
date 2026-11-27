@@ -21,6 +21,24 @@
             },
             {
                 "type": "Link",
+                "label": "Home Lab",
+                "url": "/homelab",
+                "altText": "Home Lab"
+            },
+            {
+                "type": "Link",
+                "label": "Case Studies",
+                "url": "/case-studies",
+                "altText": "Case Studies"
+            },
+            {
+                "type": "Link",
+                "label": "CCNA",
+                "url": "/ccna",
+                "altText": "CCNA"
+            },
+            {
+                "type": "Link",
                 "label": "Resume",
                 "url": "/resume",
                 "altText": "Resume"
@@ -29,7 +47,7 @@
                 "type": "Link",
                 "label": "Contact Me",
                 "altText": "",
-                "url": "#contact",
+                "url": "/#contact",
                 "showIcon": false,
                 "icon": "arrowRight",
                 "iconPosition": "right",
@@ -68,6 +86,24 @@
             },
             {
                 "type": "Link",
+                "label": "Home Lab",
+                "url": "/homelab",
+                "altText": "Home Lab"
+            },
+            {
+                "type": "Link",
+                "label": "Case Studies",
+                "url": "/case-studies",
+                "altText": "Case Studies"
+            },
+            {
+                "type": "Link",
+                "label": "CCNA",
+                "url": "/ccna",
+                "altText": "CCNA"
+            },
+            {
+                "type": "Link",
                 "label": "Resume",
                 "url": "/resume",
                 "altText": "Resume"
@@ -82,7 +118,7 @@
                 "iconPosition": "right"
             }
         ],
-        "copyrightText": "**Fueled by <span style=\"color:brown\">coffee</span> | Powered by** [**Netlify**](https://www.netlify.com/?_gl=1*1umogsu*_gcl_au*NzkzODUyMzYuMTczODYwMjIxMi4xMTc4MTg2MzMxLjE3NDE2NTc1MTYuMTc0MTY1NzUxNg..)\n",
+        "copyrightText": "**Fueled by coffee | Powered by** [**Netlify**](https://www.netlify.com/?_gl=1*1umogsu*_gcl_au*NzkzODUyMzYuMTczODYwMjIxMi4xMTc4MTg2MzMxLjE3NDE2NTc1MTYuMTc0MTY1NzUxNg..)\n",
         "styles": {
             "self": {
                 "width": "narrow",

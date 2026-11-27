@@ -74,7 +74,7 @@ function MediaGalleryImage(props: MediaGalleryItemProps) {
         <figure className={classNames('overflow-hidden', 'relative', 'w-full', mapAspectRatioStyles(aspectRatio))}>
             <ImageBlock
                 {...image}
-                className={classNames('w-full h-full object-cover', {
+                className={classNames('w-full h-full object-contain', {
                     'transition-transform hover:scale-105': enableHover
                 })}
             />
@@ -101,6 +101,8 @@ function mapAspectRatioStyles(aspectRatio) {
             return 'aspect-4/3';
         case '16:9':
             return 'aspect-video';
+        case '3:1':
+            return 'aspect-3/1';
         default:
             return null;
     }

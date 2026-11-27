@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="1050" viewBox="0 0 700 1050" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#1C1B1A"/>
+    </marker>
+  </defs>
+
+  <!-- Internet -->
+  <rect x="140" y="28" width="420" height="72" rx="12" fill="#FFFFFF" stroke="#1C1B1A" stroke-width="2.5"/>
+  <text x="350" y="74" text-anchor="middle" font-size="32" font-weight="bold" fill="#1C1B1A">Internet — Comcast</text>
+  <line x1="350" y1="100" x2="350" y2="140" stroke="#1C1B1A" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- OPNsense -->
+  <rect x="80" y="148" width="540" height="110" rx="12" fill="#FFFFFF" stroke="#C74634" stroke-width="3"/>
+  <text x="350" y="196" text-anchor="middle" font-size="38" font-weight="bold" fill="#C74634">OPNsense</text>
+  <text x="350" y="236" text-anchor="middle" font-size="25" fill="#1C1B1A">Firewall · Router · IDS/IPS · VPN</text>
+  <line x1="350" y1="258" x2="350" y2="298" stroke="#1C1B1A" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Segmentation bar -->
+  <rect x="70" y="306" width="560" height="72" rx="12" fill="#1C1B1A"/>
+  <text x="350" y="352" text-anchor="middle" font-size="30" font-weight="bold" fill="#F5F1E3">Segmented networks (VLANs)</text>
+  <line x1="350" y1="378" x2="350" y2="418" stroke="#1C1B1A" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Proxmox -->
+  <rect x="110" y="426" width="480" height="140" rx="12" fill="#FFFFFF" stroke="#1C1B1A" stroke-width="2.5"/>
+  <text x="350" y="474" text-anchor="middle" font-size="34" font-weight="bold" fill="#1C1B1A">Proxmox VE</text>
+  <text x="350" y="514" text-anchor="middle" font-size="24" fill="#1C1B1A">VMs &amp; containers</text>
+  <text x="350" y="546" text-anchor="middle" font-size="24" fill="#1C1B1A">Jellyfin · Docker · OpenClaw</text>
+  <line x1="350" y1="566" x2="350" y2="606" stroke="#1C1B1A" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Pi-hole -->
+  <rect x="110" y="614" width="480" height="110" rx="12" fill="#FFFFFF" stroke="#1C1B1A" stroke-width="2.5"/>
+  <text x="350" y="662" text-anchor="middle" font-size="34" font-weight="bold" fill="#1C1B1A">Pi-hole</text>
+  <text x="350" y="700" text-anchor="middle" font-size="24" fill="#1C1B1A">Network-wide DNS · Ad blocking</text>
+  <line x1="350" y1="724" x2="350" y2="764" stroke="#1C1B1A" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Monitoring -->
+  <rect x="110" y="772" width="480" height="110" rx="12" fill="#FFFFFF" stroke="#1C1B1A" stroke-width="2.5"/>
+  <text x="350" y="820" text-anchor="middle" font-size="34" font-weight="bold" fill="#1C1B1A">Monitoring</text>
+  <text x="350" y="858" text-anchor="middle" font-size="24" fill="#1C1B1A">Prometheus · Grafana dashboards</text>
+
+  <!-- Caption -->
+  <text x="350" y="940" text-anchor="middle" font-size="24" fill="#5C5A54">Configs and procedures documented</text>
+  <text x="350" y="972" text-anchor="middle" font-size="24" fill="#5C5A54">in a personal knowledge base.</text>
+</svg>
