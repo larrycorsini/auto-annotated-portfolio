@@ -5,8 +5,7 @@ sections:
   - type: HeroSection
     title: CCNA — IN PROGRESS
     subtitle: >-
-      Coursework complete, reviewing daily, exam targeted for January 2027 —
-      before the current version changes over.
+      Coursework complete, reviewing daily — the exam is the next step.
     text: >-
       I don't hold the CCNA yet, and I won't claim it until I do. What I have
       done is the full course, and what I'm doing now is daily review and
@@ -33,7 +32,7 @@ sections:
       *   **Coursework complete** — finished FlackBox's full CCNA course (200-301).
       *   **Reviewing daily** — Anki flashcards, every day.
       *   **Hands-on practice** — the [home lab](/homelab): OPNsense, VLAN segmentation, and DNS are the same concepts the exam covers.
-      *   **Exam** — targeting January 2027. The current exam version runs until February 2, 2027; v2.0 takes over February 3, 2027, adding an AI / network operations domain and heavier troubleshooting — so January is the window.
+      *   **Exam** — in progress. The current exam version runs until February 2, 2027; v2.0 takes over February 3, 2027, adding an AI / network operations domain and heavier troubleshooting.
       *   **Cost** — $300 + tax.
   - type: TextSection
     variant: variant-a
