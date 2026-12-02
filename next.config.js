@@ -10,19 +10,8 @@ const nextConfig = {
     },
     // Add output configuration for static site generation
     output: 'export', // Ensures static export, compatible with Netlify
-    async headers() {
-        return [
-            {
-                source: "/:path*",
-                headers: [
-                    {
-                        key: "Content-Type",
-                        value: "text/html",
-                    },
-                ],
-            },
-        ];
-    },
+    // NOTE: Next.js headers() is ignored for static exports (see build
+    // warning) - security headers live in netlify.toml instead.
 };
 
 module.exports = nextConfig;
