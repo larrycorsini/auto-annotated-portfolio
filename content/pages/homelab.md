@@ -107,7 +107,7 @@ sections:
 
       **Prometheus + Grafana** — metrics and dashboards for system health, so problems show up as graphs before they show up as outages.
 
-      **What I practice here:** VLAN segmentation, firewall rules, VPN access, DNS, monitoring and dashboards — and documenting configs, topology, and procedures so the lab can be rebuilt from notes, not from memory.
+      **What I practice here:** VLAN segmentation, firewall rules, VPN access, DNS, monitoring and dashboards — and documenting configs, topology, and procedures so the lab can be rebuilt from notes, not from memory. New segments get sketched first in the [VLAN planner](/vlan-planner) before anything changes on OPNsense.
 
       The lab changes as I learn — the diagram shows its current shape. The original build is also written up as a project: [Proxmox VE-Based Home Lab](/projects/project-two).
 ---

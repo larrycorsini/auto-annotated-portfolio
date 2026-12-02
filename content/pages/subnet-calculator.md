@@ -52,4 +52,13 @@ sections:
       point-to-point link with two usable addresses (RFC 3021), and a /32 is a
       single host. Everything else is total addresses minus two (network and
       broadcast).
+  - type: TextSection
+    variant: variant-a
+    subtitle: 'More networking tools:'
+    colors: colors-b
+    text: |
+      Two more tools in the same set: the [common ports reference](/ports) —
+      the ports a network engineer actually looks up, searchable and flagged
+      for the CCNA core — and the [VLAN planner](/vlan-planner), for laying
+      out segments before touching the switch.
 ---
