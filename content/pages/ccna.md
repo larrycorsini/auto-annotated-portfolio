@@ -32,23 +32,7 @@ sections:
       *   **Coursework complete** — finished FlackBox's full CCNA course (200-301).
       *   **Reviewing daily** — Anki flashcards, every day.
       *   **Hands-on practice** — the [home lab](/homelab): OPNsense, VLAN segmentation, and DNS are the same concepts the exam covers.
-      *   **Exam** — in progress. The current exam version runs until February 2, 2027; v2.0 takes over February 3, 2027, adding an AI / network operations domain and heavier troubleshooting.
-      *   **Cost** — $300 + tax.
-  - type: TextSection
-    variant: variant-a
-    subtitle: 'The six exam domains:'
-    colors: colors-b
-    text: |
-      *   **Network Fundamentals (20%)** — coursework complete, in daily review
-      *   **Network Access (20%)** — coursework complete, in daily review
-      *   **IP Connectivity (25%)** — coursework complete, in daily review
-      *   **IP Services (10%)** — coursework complete, in daily review
-      *   **Security Fundamentals (15%)** — coursework complete, in daily review
-      *   **Automation and Programmability (10%)** — coursework complete, in daily review
-
-      The domains aren't the hard part anymore — they're the review list. The
-      remaining work is exam readiness: timed practice and lab reps until the
-      answers are fast, not just right.
+      *   **Subnetting practice** — I built a [subnet calculator](/subnet-calculator) for the site: the same network math, live in the browser.
   - type: TextSection
     variant: variant-a
     subtitle: 'Why it matters:'
