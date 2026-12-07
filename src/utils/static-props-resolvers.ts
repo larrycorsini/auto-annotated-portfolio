@@ -96,8 +96,18 @@ function getAllPostsSorted(objects: ContentObject[]) {
 
 function getAllProjectsSorted(objects: ContentObject[]) {
     const all = objects.filter((object) => object.__metadata?.modelName === 'ProjectLayout') as ProjectLayout[];
-    const sorted = all.sort(
-        (projectA, projectB) => new Date(projectB.date).getTime() - new Date(projectA.date).getTime()
-    );
+    // Curated feed order: a project page can set `feedOrder` in its frontmatter
+    // to pin its position on /projects (1 = first). Projects without feedOrder
+    // fall back to newest-first by date, after the ordered ones. The `date`
+    // shown on each project page is left alone — it is the real project date,
+    // not a sort hack.
+    const sorted = all.sort((projectA, projectB) => {
+        const orderA = (projectA as any).feedOrder;
+        const orderB = (projectB as any).feedOrder;
+        if (orderA != null && orderB != null) return orderA - orderB;
+        if (orderA != null) return -1;
+        if (orderB != null) return 1;
+        return new Date(projectB.date).getTime() - new Date(projectA.date).getTime();
+    });
     return sorted;
 }

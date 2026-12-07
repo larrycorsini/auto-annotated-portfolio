@@ -67,13 +67,13 @@ function HeaderVariantB(props) {
         <div className="relative flex items-stretch">
             <SiteLogoLink {...logoProps} />
             {primaryLinks.length > 0 && (
-                <ul className="hidden ml-auto border-l border-current divide-x divide-current lg:flex">
+                <ul className="hidden ml-auto border-l border-current divide-x divide-current xl:flex">
                     <ListOfLinks links={primaryLinks} inMobileMenu={false} />
                 </ul>
             )}
             {socialLinks.length > 0 && (
                 <ul
-                    className={classNames('hidden border-l border-current pr-4 lg:flex', {
+                    className={classNames('hidden border-l border-current pr-4 xl:flex', {
                         'ml-auto': primaryLinks.length === 0
                     })}
                 >
@@ -126,7 +126,7 @@ function MobileMenu(props) {
     }, [router.events]);
 
     return (
-        <div className="ml-auto lg:hidden">
+        <div className="ml-auto xl:hidden">
             <button
                 aria-label="Open Menu"
                 className="h-10 min-h-full p-4 text-lg border-l border-current focus:outline-hidden"

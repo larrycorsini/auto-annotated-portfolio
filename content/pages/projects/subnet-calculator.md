@@ -3,6 +3,7 @@ type: ProjectLayout
 title: Subnet Calculator
 colors: colors-b
 date: '2026-12-01'
+feedOrder: 7
 client: Networking tool
 description: >-
   An interactive subnet calculator I built for the site: type an IP address,

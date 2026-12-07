@@ -3,6 +3,7 @@ type: ProjectLayout
 title: Proxmox VE-Based Home Lab
 colors: colors-b
 date: '2025-02-01'
+feedOrder: 4
 client: Virtualized Networking and Security Lab
 description: >-
   This project involved designing and implementing a Proxmox VE-based lab

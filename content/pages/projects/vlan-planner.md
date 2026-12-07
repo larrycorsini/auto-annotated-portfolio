@@ -3,6 +3,7 @@ type: ProjectLayout
 title: VLAN Planner
 colors: colors-b
 date: '2026-12-01'
+feedOrder: 8
 client: Networking tool
 description: >-
   A planner for laying out VLANs before touching the switch: add segments with

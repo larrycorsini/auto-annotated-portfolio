@@ -1,6 +1,6 @@
 {
     "type": "Config",
-    "favicon": "/images/android-chrome-512x512.png",
+    "favicon": "/images/favicon-lc-v2.png",
     "header": {
         "type": "Header",
         "headerVariant": "variant-b",
@@ -36,6 +36,12 @@
                 "label": "CCNA",
                 "url": "/ccna",
                 "altText": "CCNA"
+            },
+            {
+                "type": "Link",
+                "label": "Labs",
+                "url": "/ccna-labs",
+                "altText": "CCNA Labs"
             },
             {
                 "type": "Link",
@@ -104,6 +110,12 @@
             },
             {
                 "type": "Link",
+                "label": "Labs",
+                "url": "/ccna-labs",
+                "altText": "CCNA Labs"
+            },
+            {
+                "type": "Link",
                 "label": "Resume",
                 "url": "/resume",
                 "altText": "Resume"
@@ -131,5 +143,5 @@
             }
         }
     },
-    "defaultSocialImage": "/images/android-chrome-512x512.png"
+    "defaultSocialImage": "/images/favicon-lc-v2.png"
 }

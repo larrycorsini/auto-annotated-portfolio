@@ -110,7 +110,9 @@ sections:
     title: Go Deeper
     text: >+
       Tour the home lab topology, read four troubleshooting write-ups from
-      real incidents, and see where the CCNA stands.
+      real incidents, and see where the CCNA stands — then try eighteen
+      playable CCNA command labs and three networking tools: a subnet
+      calculator, a common ports reference, and a VLAN planner.
     actions:
       - type: Button
         label: Home Lab
@@ -134,6 +136,15 @@ sections:
         label: CCNA Progress
         altText: CCNA Progress
         url: /ccna
+        showIcon: true
+        icon: arrowRight
+        iconPosition: right
+        style: primary
+        elementId: ''
+      - type: Button
+        label: CCNA Labs
+        altText: CCNA Labs
+        url: /ccna-labs
         showIcon: true
         icon: arrowRight
         iconPosition: right

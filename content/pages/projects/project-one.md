@@ -3,6 +3,7 @@ type: ProjectLayout
 title: OPNsense Tunnel Setup
 colors: colors-b
 date: '2025-02-15'
+feedOrder: 2
 client: Secure Remote Network Access
 description: >-
   In this project, I used Cloudflare Tunnel to securely access OPNsense,

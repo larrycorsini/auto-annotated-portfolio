@@ -3,6 +3,7 @@ type: ProjectLayout
 title: Jellyfin Media Server in Proxmox
 colors: colors-b
 date: '2025-02-01'
+feedOrder: 3
 client: Self-Hosted Media Server Deployment
 description: >-
   In this project, I deployed a Jellyfin media server within Proxmox VE to

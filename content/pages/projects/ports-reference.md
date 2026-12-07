@@ -3,6 +3,7 @@ type: ProjectLayout
 title: Common Ports Reference
 colors: colors-b
 date: '2026-12-01'
+feedOrder: 6
 client: Networking tool
 description: >-
   A searchable reference of the ports a network engineer actually looks up:

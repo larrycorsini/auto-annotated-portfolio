@@ -57,8 +57,9 @@ sections:
     subtitle: 'More networking tools:'
     colors: colors-b
     text: |
-      Two more tools in the same set: the [common ports reference](/ports) —
-      the ports a network engineer actually looks up, searchable and flagged
-      for the CCNA core — and the [VLAN planner](/vlan-planner), for laying
-      out segments before touching the switch.
+      The rest of the set: the [common ports reference](/ports) — the ports a
+      network engineer actually looks up, searchable and flagged for the CCNA
+      core — the [VLAN planner](/vlan-planner), for laying out segments
+      before touching the switch — and the [CCNA command labs](/ccna-labs),
+      eighteen playable IOS simulators covering the whole CCNA.
 ---
