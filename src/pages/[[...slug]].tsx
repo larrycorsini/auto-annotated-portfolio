@@ -25,8 +25,11 @@ const Page: React.FC<PageComponentProps> = (props) => {
                     }
                     return <meta key={metaTag.property} name={metaTag.property} content={metaTag.content} />;
                 })}
-                <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+                <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
                 {site.favicon && <link rel="icon" href={site.favicon} />}
+                <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-v2.png" />
+                <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-v2.png" />
+                <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-v2.png" />
             </Head>
             <DynamicComponent {...props} />
         </>
