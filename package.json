@@ -20,7 +20,7 @@
     },
     "devDependencies": {
         "@netlify/plugin-nextjs": "^5.10.0",
-        "@stackbit/cms-git": "^1.0.30",
+        "@stackbit/cms-git": "^1.0.38",
         "@stackbit/types": "^2.1.11",
         "@tailwindcss/typography": "^0.5.16",
         "@types/glob": "^8.1.0",
